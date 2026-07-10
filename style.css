@@ -1,0 +1,1737 @@
+/* ==================================
+   LUARTE DA FOTOGRAFIA
+   STYLE CSS - PARTE 1/4
+================================== */
+
+
+/* GOOGLE FONTES */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+
+html{
+    overflow-x:hidden;
+}
+
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#fff7fa;
+
+    color:#333;
+
+    overflow-x:hidden;
+
+}
+
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+
+ul{
+
+    list-style:none;
+
+}
+
+
+section{
+
+    padding:100px 8%;
+
+}
+
+
+/* ==================================
+        VARIÁVEIS
+================================== */
+
+
+:root{
+
+    --rosa-claro:#f8d7e5;
+
+    --rosa:#f3b6ce;
+
+    --rosa-forte:#df8eaf;
+
+    --rosa-hover:#cf7198;
+
+
+    --branco:#ffffff;
+
+
+    --preto:#222222;
+
+
+    --cinza:#666;
+
+
+    --fundo:#fff7fa;
+
+
+    --sombra:
+    0 15px 40px rgba(0,0,0,.08);
+
+}
+
+
+
+/* ==================================
+        HEADER
+================================== */
+
+
+header{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    padding:20px 8%;
+
+    z-index:1000;
+
+    transition:.4s;
+
+}
+
+
+header.ativo{
+
+    background:rgba(255,255,255,.90);
+
+    backdrop-filter:blur(15px);
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+}
+
+
+
+nav{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+
+.logo img{
+
+    width:170px;
+
+}
+
+
+
+nav ul{
+
+    display:flex;
+
+    gap:35px;
+
+}
+
+
+
+nav ul li a{
+
+    font-size:15px;
+
+    font-weight:500;
+
+    color:#333;
+
+    position:relative;
+
+    transition:.3s;
+
+}
+
+
+
+nav ul li a:hover{
+
+    color:var(--rosa-hover);
+
+}
+
+
+
+nav ul li a::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:0;
+
+    height:2px;
+
+    bottom:-7px;
+
+    left:0;
+
+    background:var(--rosa-hover);
+
+    transition:.3s;
+
+}
+
+
+
+nav ul li a:hover::after{
+
+    width:100%;
+
+}
+
+
+
+
+.btn-menu{
+
+    background:var(--rosa-forte);
+
+    color:white;
+
+    padding:14px 30px;
+
+    border-radius:40px;
+
+    font-weight:600;
+
+    transition:.4s;
+
+}
+
+
+
+.btn-menu:hover{
+
+    background:var(--rosa-hover);
+
+    transform:translateY(-3px);
+
+}
+
+
+
+
+
+/* ==================================
+            HERO
+================================== */
+
+
+.hero{
+
+    height:100vh;
+
+    min-height:700px;
+
+    background:
+
+    linear-gradient(
+    rgba(255,255,255,.25),
+    rgba(255,255,255,.55)
+    ),
+
+    url("imagens/banner.jpg");
+
+
+    background-size:cover;
+
+    background-position:center;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    position:relative;
+
+}
+
+
+
+.hero::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+    rgba(255,220,235,.35);
+
+}
+
+
+
+.hero-content{
+
+    position:relative;
+
+    z-index:2;
+
+    max-width:900px;
+
+}
+
+
+
+.hero h1{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:75px;
+
+    line-height:1.2;
+
+    color:#333;
+
+}
+
+
+
+.hero h1 span{
+
+    color:var(--rosa-hover);
+
+}
+
+
+
+.hero p{
+
+    font-size:20px;
+
+    margin:30px auto;
+
+    max-width:700px;
+
+    color:#555;
+
+    line-height:32px;
+
+}
+
+
+
+.hero-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+.btn{
+
+    padding:16px 40px;
+
+    background:var(--rosa-forte);
+
+    color:white;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:.4s;
+
+}
+
+
+
+.btn:hover{
+
+    background:var(--rosa-hover);
+
+    transform:translateY(-5px);
+
+}
+
+
+
+.btn-outline{
+
+    padding:16px 40px;
+
+    border:2px solid var(--rosa-forte);
+
+    border-radius:50px;
+
+    color:var(--rosa-hover);
+
+    font-weight:600;
+
+    transition:.4s;
+
+}
+
+
+
+.btn-outline:hover{
+
+    background:var(--rosa-forte);
+
+    color:white;
+
+}
+
+/* ==================================
+          SOBRE
+================================== */
+
+
+.sobre{
+
+    background:#fff;
+
+}
+
+
+
+.container{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:70px;
+
+}
+
+
+
+.sobre-img{
+
+    flex:1;
+
+}
+
+
+
+.sobre-img img{
+
+    border-radius:25px;
+
+    box-shadow:var(--sombra);
+
+}
+
+
+
+.sobre-texto{
+
+    flex:1;
+
+}
+
+
+
+.subtitulo{
+
+    color:var(--rosa-hover);
+
+    font-size:14px;
+
+    text-transform:uppercase;
+
+    letter-spacing:3px;
+
+    font-weight:600;
+
+}
+
+
+
+.sobre-texto h2{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:48px;
+
+    color:var(--preto);
+
+    margin:20px 0;
+
+}
+
+
+
+.sobre-texto p{
+
+    color:var(--cinza);
+
+    line-height:32px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.sobre-lista{
+
+    margin-top:30px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+
+
+.sobre-lista div{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    font-size:17px;
+
+}
+
+
+
+.sobre-lista i{
+
+    font-size:30px;
+
+    color:var(--rosa-hover);
+
+}
+
+
+
+
+
+/* ==================================
+        NÚMEROS
+================================== */
+
+
+.numeros{
+
+    background:var(--rosa-claro);
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+    text-align:center;
+
+}
+
+
+
+.numero{
+
+    background:white;
+
+    padding:40px 20px;
+
+    border-radius:25px;
+
+    box-shadow:var(--sombra);
+
+}
+
+
+
+.numero h2{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:45px;
+
+    color:var(--rosa-hover);
+
+}
+
+
+
+.numero p{
+
+    color:#666;
+
+    margin-top:10px;
+
+}
+
+
+
+
+
+/* ==================================
+          TÍTULOS
+================================== */
+
+
+.titulo{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+
+
+.titulo span{
+
+    color:var(--rosa-hover);
+
+    text-transform:uppercase;
+
+    letter-spacing:3px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+
+
+.titulo h2{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:50px;
+
+    margin-top:15px;
+
+    color:var(--preto);
+
+}
+
+
+
+
+
+/* ==================================
+          SERVIÇOS
+================================== */
+
+
+.servicos{
+
+    background:var(--fundo);
+
+}
+
+
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+}
+
+
+
+.card{
+
+    background:white;
+
+    padding:40px 30px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:var(--sombra);
+
+    transition:.4s;
+
+}
+
+
+
+.card:hover{
+
+    transform:translateY(-12px);
+
+}
+
+
+
+.card i{
+
+    font-size:60px;
+
+    color:var(--rosa-hover);
+
+}
+
+
+
+.card h3{
+
+    margin:20px 0 15px;
+
+    font-size:22px;
+
+}
+
+
+
+.card p{
+
+    color:#666;
+
+    line-height:28px;
+
+}
+
+
+
+
+
+
+
+/* ==================================
+          PORTFÓLIO
+================================== */
+
+
+.portfolio{
+
+    background:#fff;
+
+}
+
+
+
+.galeria{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+
+
+.foto{
+
+    height:350px;
+
+    overflow:hidden;
+
+    border-radius:25px;
+
+    cursor:pointer;
+
+    box-shadow:var(--sombra);
+
+}
+
+
+
+.foto img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    transition:.6s;
+
+}
+
+
+
+.foto:hover img{
+
+    transform:scale(1.12);
+
+}
+
+
+
+
+
+/* ==================================
+       EFEITO DE HOVER
+================================== */
+
+
+.foto::after{
+
+    content:"Ver foto";
+
+    position:absolute;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(243,182,206,.5);
+
+    color:white;
+
+    font-size:22px;
+
+    opacity:0;
+
+    transition:.4s;
+
+}
+
+
+
+.foto:hover::after{
+
+    opacity:1;
+
+}
+
+
+/* ==================================
+        DEPOIMENTOS
+================================== */
+
+
+.depoimentos{
+
+    background:var(--rosa-claro);
+
+}
+
+
+
+.depoimentos-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+
+
+.depoimento{
+
+    background:white;
+
+    padding:40px 30px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:var(--sombra);
+
+    transition:.4s;
+
+}
+
+
+
+.depoimento:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+
+.depoimento i{
+
+    font-size:55px;
+
+    color:var(--rosa-hover);
+
+}
+
+
+
+.depoimento p{
+
+    color:#666;
+
+    line-height:30px;
+
+    margin:25px 0;
+
+}
+
+
+
+.depoimento h3{
+
+    color:#f3b400;
+
+    letter-spacing:5px;
+
+}
+
+
+
+.depoimento span{
+
+    color:#999;
+
+}
+
+
+
+
+
+/* ==================================
+          INSTAGRAM
+================================== */
+
+
+.instagram{
+
+    background:#fff7fa;
+
+    text-align:center;
+
+}
+
+
+
+.instagram-box{
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+
+
+.instagram-box i{
+
+    font-size:80px;
+
+    color:var(--rosa-hover);
+
+}
+
+
+
+.instagram-box h2{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:45px;
+
+    margin:20px 0;
+
+}
+
+
+
+.instagram-box p{
+
+    color:#666;
+
+    font-size:18px;
+
+}
+
+
+
+.btn-instagram{
+
+    display:inline-block;
+
+    margin-top:30px;
+
+    padding:15px 45px;
+
+    border-radius:50px;
+
+    background:var(--rosa-forte);
+
+    color:white;
+
+    font-weight:600;
+
+    transition:.4s;
+
+}
+
+
+
+.btn-instagram:hover{
+
+    background:var(--rosa-hover);
+
+    transform:translateY(-5px);
+
+}
+
+
+
+
+
+/* ==================================
+          CONTATO
+================================== */
+
+
+.contato{
+
+    background:white;
+
+}
+
+
+
+.contato form{
+
+    max-width:800px;
+
+    margin:auto;
+
+}
+
+
+
+.campo{
+
+    margin-bottom:20px;
+
+}
+
+
+
+.campo input,
+.campo textarea,
+.campo select{
+
+    width:100%;
+
+    padding:18px;
+
+    border-radius:15px;
+
+    border:2px solid #eee;
+
+    outline:none;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+
+
+.campo input:focus,
+.campo textarea:focus,
+.campo select:focus{
+
+    border-color:var(--rosa-forte);
+
+}
+
+
+
+.campo textarea{
+
+    resize:none;
+
+}
+
+
+
+.contato button{
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:var(--rosa-forte);
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+
+
+.contato button:hover{
+
+    background:var(--rosa-hover);
+
+    transform:translateY(-4px);
+
+}
+
+
+
+
+
+/* ==================================
+          WHATSAPP
+================================== */
+
+
+.whatsapp{
+
+    position:fixed;
+
+    right:30px;
+
+    bottom:30px;
+
+    width:65px;
+
+    height:65px;
+
+    background:#25d366;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    color:white;
+
+    font-size:35px;
+
+    z-index:999;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+
+    transition:.4s;
+
+}
+
+
+
+.whatsapp:hover{
+
+    transform:scale(1.1);
+
+}
+
+
+
+
+
+/* ==================================
+             FOOTER
+================================== */
+
+
+footer{
+
+    background:#222;
+
+    color:white;
+
+    padding:35px 8% 20px;
+
+    text-align:center;
+
+}
+
+
+footer img{
+
+    width:140px;
+
+    margin:0 auto 10px;
+
+}
+
+
+footer p{
+
+    color:#ddd;
+
+    margin:10px auto;
+
+    font-size:14px;
+
+}
+
+
+.redes{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin:15px 0;
+
+}
+
+
+.redes a{
+
+    width:40px;
+
+    height:40px;
+
+}
+
+
+.redes i{
+
+    font-size:20px;
+
+}
+
+
+.copy{
+
+    font-size:12px;
+
+    margin-top:20px;
+
+}
+
+
+
+/* ==================================
+          ANIMAÇÕES
+================================== */
+
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+.hero-content{
+
+    animation:aparecer 1s ease;
+
+}
+
+
+
+.card,
+.foto,
+.depoimento,
+.numero{
+
+    animation:aparecer .8s ease;
+
+}
+
+
+
+
+
+/* ==================================
+          SCROLL SUAVE
+================================== */
+
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+
+::-webkit-scrollbar-track{
+
+    background:#fff;
+
+}
+
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--rosa-forte);
+
+    border-radius:20px;
+
+}
+
+
+
+
+
+/* ==================================
+          TABLET
+================================== */
+
+
+@media(max-width:1100px){
+
+
+    section{
+
+        padding:80px 5%;
+
+    }
+
+
+    header{
+
+        padding:20px 5%;
+
+    }
+
+
+    nav ul{
+
+        gap:20px;
+
+    }
+
+
+    .hero h1{
+
+        font-size:60px;
+
+    }
+
+
+    .galeria{
+
+        grid-template-columns:repeat(3,1fr);
+
+    }
+
+
+    .numeros{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+
+    .depoimentos-container{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+
+}
+
+
+
+
+
+/* ==================================
+          CELULAR
+================================== */
+
+
+@media(max-width:768px){
+
+
+    section{
+
+        padding:70px 5%;
+
+    }
+
+
+
+    header{
+
+        background:white;
+
+    }
+
+
+
+    nav{
+
+        flex-direction:column;
+
+        gap:20px;
+
+    }
+
+
+
+    .logo img{
+
+        width:150px;
+
+    }
+
+
+
+    nav ul{
+
+        display:none;
+
+    }
+
+
+
+    .btn-menu{
+
+        padding:12px 25px;
+
+    }
+
+
+
+
+
+    /* HERO */
+
+
+    .hero{
+
+        height:90vh;
+
+    }
+
+
+
+    .hero h1{
+
+        font-size:38px;
+
+    }
+
+
+
+    .hero p{
+
+        font-size:16px;
+
+        line-height:26px;
+
+    }
+
+
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+
+
+    .btn,
+    .btn-outline{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+
+
+
+
+
+    /* SOBRE */
+
+
+    .container{
+
+        flex-direction:column;
+
+    }
+
+
+
+    .sobre-texto h2{
+
+        font-size:35px;
+
+    }
+
+
+
+    .sobre-texto p{
+
+        line-height:28px;
+
+    }
+
+
+
+
+
+    /* NÚMEROS */
+
+
+    .numeros{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+
+    .numero h2{
+
+        font-size:38px;
+
+    }
+
+
+
+
+
+
+    /* TÍTULOS */
+
+
+    .titulo h2{
+
+        font-size:34px;
+
+    }
+
+
+
+
+
+
+    /* SERVIÇOS */
+
+
+    .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+
+
+
+
+    /* PORTFÓLIO */
+
+
+    .galeria{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+
+    .foto{
+
+        height:400px;
+
+    }
+
+
+
+
+
+
+
+    /* DEPOIMENTOS */
+
+
+    .depoimentos-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+
+
+
+
+    /* INSTAGRAM */
+
+
+    .instagram-box h2{
+
+        font-size:34px;
+
+    }
+
+
+
+
+
+
+
+    /* WHATSAPP */
+
+
+    .whatsapp{
+
+        width:55px;
+
+        height:55px;
+
+        right:20px;
+
+        bottom:20px;
+
+        font-size:30px;
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+/* ==================================
+          CELULAR PEQUENO
+================================== */
+
+
+@media(max-width:420px){
+
+
+    .hero h1{
+
+        font-size:32px;
+
+    }
+
+
+    .titulo h2{
+
+        font-size:30px;
+
+    }
+
+
+    .card{
+
+        padding:30px 20px;
+
+    }
+
+
+    .sobre-texto h2{
+
+        font-size:30px;
+
+    }
+
+
+
+}
